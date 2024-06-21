@@ -28,6 +28,4 @@ I tillegg til APIer for saksbehandling av AFP Offentlig Livsvarig, trenger tjene
 
 Det blir også utviklet nye API for simulereringer som tar hensyn til AFP Offentlig Livsvarig for denne brukergruppen (de som er født fra og med 1963), og som tjenestepensjonsordningene kan bruke feks i sine pensjonskalkulatorer:
 
-* [Simuler Alderspensjon fra folketrygden](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/alderspensjon-controller/simulerFolketrygdbeholdning)
-* [Simulert Folketrygdbeholdning](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/beholdning-controller/simulerFolketrygdbeholdning_1)
-* [Simulert tidlisgst mulige uttak](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/uttak-controller/tidligstMuligUttak)
+* [Dokumentasjon av pensjonssimuleringstjenester](https://github.com/navikt/pensjonssimulator/wiki)
